@@ -1,0 +1,3 @@
+C:\mingw64\bin\cmake.exe -E rm -f CMakeFiles\vxamod.dir/objects.a
+C:\mingw32\bin\ar.exe qc CMakeFiles\vxamod.dir/objects.a @CMakeFiles\vxamod.dir\objects1.rsp
+C:\mingw32\bin\g++.exe -m32 -static -static-libgcc -static-libstdc++ -Wl,--whole-archive CMakeFiles\vxamod.dir/objects.a -Wl,--no-whole-archive -o vxamod.exe -Wl,--out-implib,libvxamod.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\vxamod.dir\linkLibs.rsp

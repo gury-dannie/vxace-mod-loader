@@ -1,0 +1,4 @@
+C:/Users/guryd/Documents/Coding/vx-ace-mod-loader/build/CMakeFiles/ModPayload.dir
+C:/Users/guryd/Documents/Coding/vx-ace-mod-loader/build/CMakeFiles/vxamod.dir
+C:/Users/guryd/Documents/Coding/vx-ace-mod-loader/build/CMakeFiles/edit_cache.dir
+C:/Users/guryd/Documents/Coding/vx-ace-mod-loader/build/CMakeFiles/rebuild_cache.dir
